@@ -245,7 +245,7 @@ const Projects = () => {
         >
           <p className="text-slate-400 mb-6">Want to see more of my work?</p>
           <motion.a
-            href="https://github.com/yourusername"
+            href="https://github.com/Ranjith-2006"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05, y: -2 }}
